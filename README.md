@@ -1,0 +1,13 @@
+- Project Introduction
+- Application Description
+- Technologies Used
+- Project Structure
+- Installation Guide
+- How to Run Application
+- Dockerfile Explanation
+- Docker Image Build Process
+- Docker Hub Upload Process
+- Deployment Instructions
+- New Technologies Learned
+- Conclusion
+
